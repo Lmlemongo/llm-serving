@@ -1,0 +1,23 @@
+# 模型文件 (太大，不上传)
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 环境
+.conda/
+.env
+
+# 日志
+*.log
+/tmp/
+
+# 结果文件
+benchmarks/*.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
